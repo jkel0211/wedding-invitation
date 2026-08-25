@@ -1,0 +1,18 @@
+WEDDING MUSIC SETUP
+
+1. Choose your own MP3 file.
+2. Rename it exactly:
+   wedding-music.mp3
+3. Put it inside:
+   assets/wedding-music.mp3
+4. Re-upload the whole site to Netlify.
+
+Behavior:
+- Music starts after a guest clicks "Open Invitation".
+- Volume starts at 35%.
+- A small music button appears at the bottom-right.
+- Guests can pause/play the music.
+- The song loops automatically.
+
+Important:
+Use music that you have permission to publish online.

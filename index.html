@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Wedding invitation and RSVP" />
+  <title>Wedding Invitation</title>
+
+  <!-- Free Google fonts. The site still works if they fail to load. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- BACKGROUND MUSIC
+       Replace assets/wedding-music.mp3 with your chosen MP3 file.
+       Music starts after the guest clicks "Open Invitation". -->
+  <audio id="weddingMusic" loop preload="auto">
+    <source src="assets/wedding-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button
+    id="musicToggle"
+    class="music-toggle"
+    type="button"
+    aria-label="Pause background music"
+    title="Music"
+  >
+    ♪
+  </button>
+
+
+  <!-- OPENING / HERO -->
+  <header class="hero" id="home">
+    <img class="hero-image" src="assets/hero-photo.png" alt="John Michael and Rica" />
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow">THE WEDDING OF</p>
+      <h1 class="hero-name" id="heroName1">JOHN MICHAEL</h1>
+      <div class="script-and">and</div>
+      <h1 class="hero-name" id="heroName2">RICA</h1>
+
+      <button class="outline-button" id="openInvitation" type="button">
+        ✉ Open Invitation
+      </button>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">↓</div>
+  </header>
+
+  <main id="invitationContent" class="invitation-content">
+
+    <!-- INTRO -->
+    <section class="section paper intro-section reveal">
+      <div class="ornament">✦</div>
+      <p class="small-caps" id="openingLine">Together with our families</p>
+      <h2 class="section-title" id="introHeadline">We invite you to celebrate our wedding</h2>
+      <p class="section-copy narrow" id="introText"></p>
+
+      <div class="couple-lockup">
+        <span id="introName1">John Michael T. Alarcon</span>
+        <span class="mini-and">and</span>
+        <span id="introName2">Rica B. Santos</span>
+      </div>
+    </section>
+
+    <!-- DATE / COUNTDOWN -->
+    <section class="section dark-section reveal">
+      <p class="small-caps muted-light">SAVE THE DATE</p>
+      <h2 class="date-display" id="dateDisplay">[WEDDING DATE]</h2>
+      <p class="time-display" id="timeDisplay">[WEDDING TIME]</p>
+
+      <div class="countdown" aria-label="Countdown to wedding">
+        <div><strong id="days">--</strong><span>Days</span></div>
+        <div><strong id="hours">--</strong><span>Hours</span></div>
+        <div><strong id="minutes">--</strong><span>Minutes</span></div>
+        <div><strong id="seconds">--</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="section paper reveal" id="details">
+      <p class="small-caps">WHEN & WHERE</p>
+      <h2 class="section-title">Wedding Details</h2>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <img class="detail-photo" src="assets/gallery-1.png" alt="Ceremony venue" />
+          <div class="detail-body">
+            <div class="detail-icon">♡</div>
+            <h3>Ceremony</h3>
+            <p class="detail-venue" id="ceremonyVenue">[CEREMONY VENUE]</p>
+            <p id="ceremonyAddress">[CEREMONY FULL ADDRESS]</p>
+            <p id="ceremonyTime">[WEDDING TIME]</p>
+            <a class="text-link" id="ceremonyMapsLink" href="#" target="_blank" rel="noopener">Open Map ↗</a>
+          </div>
+        </article>
+
+        <article class="detail-card">
+          <img class="detail-photo" src="assets/gallery-2.png" alt="Reception venue" />
+          <div class="detail-body">
+            <div class="detail-icon">♡</div>
+            <h3>Reception</h3>
+            <p class="detail-venue" id="receptionVenue">[RECEPTION VENUE]</p>
+            <p id="receptionAddress">[RECEPTION FULL ADDRESS]</p>
+            <a class="text-link" id="receptionMapsLink" href="#" target="_blank" rel="noopener">Open Map ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STORY / PHOTO -->
+    <section class="split-section reveal" id="story">
+      <div class="split-image">
+        <img src="assets/story-placeholder.svg" alt="Couple story photo placeholder" />
+      </div>
+      <div class="split-copy">
+        <p class="small-caps">A LITTLE ABOUT US</p>
+        <h2 class="section-title left" id="storyHeading">Our Story</h2>
+        <p id="storyBody"></p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section soft-section reveal" id="gallery">
+      <p class="small-caps">MEMORIES</p>
+      <h2 class="section-title">Our Gallery</h2>
+      <p class="section-copy narrow">Replace these placeholders with your prenup, engagement, or favorite photos.</p>
+
+      <div class="gallery-grid">
+        <img src="assets/gallery-1.png" alt="John and Rica placeholder 1" loading="lazy" />
+        <img src="assets/gallery-2.png" alt="John and Rica placeholder 2" loading="lazy" />
+        <img src="assets/gallery-3.png" alt="John and Rica placeholder 3" loading="lazy" />
+        <img src="assets/gallery-4.svg" alt="Gallery placeholder 4" loading="lazy" />
+        <img src="assets/gallery-5.svg" alt="Gallery placeholder 5" loading="lazy" />
+        <img src="assets/gallery-6.svg" alt="Gallery placeholder 6" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ATTIRE -->
+    <section class="section paper reveal">
+      <p class="small-caps">WHAT TO WEAR</p>
+      <h2 class="section-title" id="attireHeading">Dress Code</h2>
+      <div class="attire-badge" id="attirePrimary">[DRESS CODE]</div>
+      <p class="section-copy narrow" id="attireNotes"></p>
+      <p class="fine-print" id="attireAvoid"></p>
+
+      <div class="palette-row" aria-label="Placeholder wedding color palette">
+        <span style="--tone:#e9e0d2"></span>
+        <span style="--tone:#cbbba0"></span>
+        <span style="--tone:#a99c85"></span>
+        <span style="--tone:#8d8778"></span>
+        <span style="--tone:#646357"></span>
+      </div>
+      <p class="fine-print">Placeholder palette — change these colors in <code>style.css</code>.</p>
+    </section>
+
+    <!-- ENTOURAGE -->
+    <section class="section dark-section reveal">
+      <p class="small-caps muted-light">WITH OUR FAMILIES & FRIENDS</p>
+      <h2 class="section-title light">Wedding Entourage</h2>
+      <div class="entourage-grid" id="entourageGrid"></div>
+    </section>
+
+    <!-- REMINDERS -->
+    <section class="section paper reveal">
+      <p class="small-caps">A FEW NOTES</p>
+      <h2 class="section-title">Gentle Reminders</h2>
+      <div class="reminders" id="reminders"></div>
+    </section>
+
+    <!-- GIFTS -->
+    <section class="section soft-section reveal">
+      <div class="ornament">♡</div>
+      <h2 class="section-title" id="giftsHeading">Gifts</h2>
+      <p class="section-copy narrow" id="giftsBody"></p>
+    </section>
+
+    <!-- RSVP -->
+    <section class="section rsvp-section reveal" id="rsvp">
+      <div class="rsvp-shell" id="rsvpShell">
+        <p class="small-caps">PLEASE RESPOND</p>
+        <h2 class="section-title">RSVP</h2>
+        <p class="section-copy">
+          Kindly respond on or before <strong id="rsvpDeadline">[RSVP DEADLINE]</strong>.
+        </p>
+
+        <form id="rsvpForm">
+          <div class="field">
+            <label for="guestName">Full Name *</label>
+            <input id="guestName" name="guestName" required autocomplete="name" placeholder="Your full name" />
+          </div>
+
+          <fieldset class="field">
+            <legend>Will you be attending? *</legend>
+            <div class="choice-row">
+              <label class="choice-card">
+                <input type="radio" name="attendance" value="Yes" required />
+                <span>♡ Yes, I’ll be there</span>
+              </label>
+              <label class="choice-card">
+                <input type="radio" name="attendance" value="No" required />
+                <span>Sorry, I can’t make it</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div id="attendingFields">
+            <div class="field">
+              <label for="seatCount">Number of seats *</label>
+              <select id="seatCount" name="seatCount"></select>
+            </div>
+
+            <div class="field">
+              <label for="companions">Names of companion/s</label>
+              <textarea id="companions" name="companions" rows="3" placeholder="Type N/A if attending alone"></textarea>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contact">Contact Number</label>
+            <input id="contact" name="contact" inputmode="tel" placeholder="09XX XXX XXXX" />
+          </div>
+
+          <div class="field">
+            <label for="message">Message for the couple</label>
+            <textarea id="message" name="message" rows="4" placeholder="Optional message"></textarea>
+          </div>
+
+          <button class="solid-button" id="submitRsvp" type="submit">Confirm RSVP</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div id="rsvpSubmittedState" class="rsvp-submitted" hidden>
+          <div class="thank-you-icon">♡</div>
+          <p class="small-caps">RSVP RECEIVED</p>
+          <h3>Thank you for your response!</h3>
+          <p id="submittedMessage">Your response has been recorded.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p class="footer-names"><span id="footerName1">John Michael</span> <span class="mini-and">and</span> <span id="footerName2">Rica</span></p>
+      <p id="hashtag">[#YOURWEDDINGHASHTAG]</p>
+      <p class="fine-print">Made with love.</p>
+    </footer>
+
+  </main>
+
+  <script src="wedding-config.js"></script>
+  <script src="script.js"></script>
+
+  <!-- RSVP THANK-YOU CONFIRMATION -->
+  <div id="thankYouModal" class="thank-you-modal" aria-hidden="true">
+    <div class="thank-you-backdrop"></div>
+
+    <div class="thank-you-card" role="dialog" aria-modal="true" aria-labelledby="thankYouTitle">
+      <div class="thank-you-icon">♡</div>
+      <p class="small-caps">RSVP RECEIVED</p>
+      <h2 id="thankYouTitle">Thank you for your response!</h2>
+      <p id="thankYouMessage">
+        Your response has been recorded.
+      </p>
+
+      <button id="closeThankYou" class="solid-button thank-you-button" type="button">
+        Back to Invitation
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>

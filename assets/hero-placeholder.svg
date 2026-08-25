@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#36352f"/>
+      <stop offset="48%" stop-color="#24241f"/>
+      <stop offset="100%" stop-color="#11120f"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#a89b84" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#a89b84" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="72%" r="50%">
+      <stop offset="0%" stop-color="#7f7564" stop-opacity=".14"/>
+      <stop offset="100%" stop-color="#7f7564" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1200" fill="url(#bg)"/>
+  <rect width="1920" height="1200" fill="url(#glow1)"/>
+  <rect width="1920" height="1200" fill="url(#glow2)"/>
+
+  <!-- Subtle wedding-style line art only; no text -->
+  <circle cx="100" cy="90" r="230" fill="none" stroke="#f4efe6" stroke-opacity=".09" stroke-width="2"/>
+  <circle cx="1770" cy="1070" r="310" fill="none" stroke="#f4efe6" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M1510 80 C1630 140 1740 140 1880 70" fill="none" stroke="#f4efe6" stroke-opacity=".05" stroke-width="2"/>
+  <path d="M60 990 C190 920 310 940 430 1050" fill="none" stroke="#f4efe6" stroke-opacity=".05" stroke-width="2"/>
+</svg>

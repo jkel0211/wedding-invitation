@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8cfbf"/>
+      <stop offset="100%" stop-color="#b9ad9a"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <circle cx="180.0" cy="275.0" r="108.0" fill="none" stroke="#403d36" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="738.0" cy="792.0" r="171.0" fill="none" stroke="#403d36" stroke-opacity=".14" stroke-width="2"/>
+  <text x="50%" y="44%" text-anchor="middle" fill="#403d36" font-size="99.0" font-family="Georgia, serif">5</text>
+  <text x="50%" y="57%" text-anchor="middle" fill="#403d36" font-size="49.5" letter-spacing="7" font-family="Georgia, serif">GALLERY PHOTO 5</text>
+  <text x="50%" y="64%" text-anchor="middle" fill="#403d36" fill-opacity=".72" font-size="19.799999999999997" letter-spacing="3" font-family="Arial, sans-serif">REPLACE THIS IMAGE</text>
+</svg>
