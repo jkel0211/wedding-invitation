@@ -10,17 +10,17 @@ window.WEDDING_CONFIG = {
   },
 
   event: {
-    dateISO: "2026-11-30T15:00:00+08:00", // PLACEHOLDER date/time; change later
-    dateDisplay: "[WEDDING DATE]",
-    timeDisplay: "[WEDDING TIME]",
-    ceremonyVenue: "[CEREMONY VENUE]",
+    dateISO: "2026-11-13T15:00:00+08:00", // PLACEHOLDER date/time; change later
+    dateDisplay: "November 13, 2026",
+    timeDisplay: "2:30 to 4:00 of the afternoon",
+    ceremonyVenue: "Local Ng sta.Barbara",
     ceremonyAddress: "[CEREMONY FULL ADDRESS]",
     ceremonyMapsUrl: "#",
     receptionVenue: "[RECEPTION VENUE]",
     receptionAddress: "[RECEPTION FULL ADDRESS]",
     receptionMapsUrl: "#",
     mapsUrl: "#",
-    rsvpDeadline: "[RSVP DEADLINE]"
+    rsvpDeadline: "October 20, 2026"
   },
 
   invitation: {
@@ -47,17 +47,17 @@ window.WEDDING_CONFIG = {
 
   entourage: [
     { role: "Parents of the Groom", names: "Lorna & Denies" },
-    { role: "Parents of the Bride", names: "[NAME] & [NAME]" },
-    { role: "Best Man", names: "[NAME]" },
+    { role: "Parents of the Bride", names: "Salavasion Santos & [NAME]" },
+    { role: "Best Man", names: "Deneis Alarcon Jr." },
     { role: "Maid / Matron of Honor", names: "[NAME]" },
     { role: "Principal Sponsors", names: "[ADD NAMES]" },
     { role: "Secondary Sponsors", names: "[ADD NAMES]" }
   ],
 
   reminders: [
-    "[Reminder 1 — e.g. Please arrive 30 minutes before the ceremony.]",
-    "[Reminder 2 — e.g. Kindly keep phones on silent during the ceremony.]",
-    "[Reminder 3 — e.g. Adults-only reception / children welcome / other note.]"
+    "Reminder 1 — Please arrive 30 minutes before the ceremony.",
+    "Reminder 2 — Kindly keep phones on silent during the ceremony.",
+    "Reminder 3 — Adults-only reception / children welcome / other note."
   ],
 
   gifts: {
