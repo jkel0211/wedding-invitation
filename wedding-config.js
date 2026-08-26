@@ -46,10 +46,12 @@ window.WEDDING_CONFIG = {
   },
 
   entourage: [
-    { role: "Parents of the Groom", names: "Lorna & Denies" },
-    { role: "Parents of the Bride", names: "Salavasion Santos & [NAME]" },
+    { role: "Parents of the Groom", names: "Lorna Alarcon & Denies Alarcon" },
+    { role: "Parents of the Bride", names: "Salavasion Santos & the Late Reynaldo Santos Escorted by Raymond Santos" },
+
+    
     { role: "Best Man", names: "Deneis Alarcon Jr." },
-    { role: "Maid / Matron of Honor", names: "[NAME]" },
+    { role: "Maid of Honor", names: "Sherlyn Santos" },
     { role: "Principal Sponsors", names: "[ADD NAMES]" },
     { role: "Secondary Sponsors", names: "[ADD NAMES]" }
   ],
@@ -63,7 +65,7 @@ window.WEDDING_CONFIG = {
   gifts: {
     heading: "Gifts",
     body:
-      "[Optional gift message. Example: Your presence is the greatest gift. If you wish to bless us further, a monetary gift would be deeply appreciated.]"
+      "We are just so excited to celebrate with you! Please know that your presence is truly enough. If you’d still like to bless us with a gift, it will be received with love and endless gratitude, but please don't feel any pressure at all!"
   },
 
   rsvp: {
