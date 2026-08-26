@@ -3,12 +3,13 @@ name: Build and Push Docker Image
 on:
   push:
     branches:
-      - development
+      - development # Builds dev images for testing
+      - main        # Builds production images on PR merge
   workflow_dispatch:
 
 permissions:
   contents: read
-  packages: write  # Grants access to upload images to GHCR
+  packages: write
 
 jobs:
   build-and-push:
@@ -22,11 +23,26 @@ jobs:
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }} # Automatically provided by GitHub
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # Automatically generates the correct tag based on the branch
+      - name: Extract Docker metadata
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ghcr.io/${{ github.repository }}
+          tags: |
+            # If pushed to 'main', tag as 'latest' and the short commit SHA
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
+            # If pushed to 'development', tag as 'dev'
+            type=raw,value=dev,enable=${{ github.ref == 'refs/heads/development' }}
+            # Always tag with the commit SHA for traceability
+            type=sha,prefix=
 
       - name: Build and push Docker image
         uses: docker/build-push-action@v5
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ github.repository }}:latest
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
